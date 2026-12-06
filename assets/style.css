@@ -16,6 +16,7 @@ main { padding: 16px; }
 .card { background: var(--paper); border: 2px solid var(--blue-soft); border-radius: 22px; padding: 20px 20px 10px; margin: 0 0 16px; box-shadow: 0 4px 0 rgba(21,70,126,.12); }
 h1 { font-size: 27px; line-height: 1.2; font-weight: 900; margin: 4px 0 12px; }
 h2 { font-size: 20px; font-weight: 900; margin: 22px 0 8px; }
+h3 { font-size: 17px; font-weight: 900; margin: 16px 0 6px; }
 p, li { margin: 0 0 10px; }
 ul { padding-left: 22px; }
 .meta { color: var(--ink-soft); font-size: 15px; }
